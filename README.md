@@ -1,0 +1,1 @@
+These data are provide from the google form questionnaire (https://docs.google.com/forms/d/1b8s5qikcw_Pupgsq-xBaqrfaorzyj1D5GXztzra_qRE/edit) in rural city of Moheli named Ndrondroni where most of people lived under the poverty line.
